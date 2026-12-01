@@ -1,7 +1,7 @@
 "use client";
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { FaLinkedin, FaCode, FaServer, FaDatabase, FaLightbulb, FaCubes } from "react-icons/fa";
+import { FaLinkedin, FaCubes } from "react-icons/fa";
 import { FaPython } from "react-icons/fa6";
 import {
   SiNextdotjs,
@@ -18,31 +18,6 @@ import {
   SiJavascript,
 } from "react-icons/si";
 import styles from './GlowingBorder.module.css';
-
-const highlights = [
-  {
-    icon: <FaCode className="w-5 h-5" />,
-    title: "Frontend Craft",
-    description: "Pixel-perfect interfaces with Next.js, TypeScript, and Tailwind CSS — performance and polish in every component.",
-  },
-  {
-    icon: <FaServer className="w-5 h-5" />,
-    title: "Backend Systems",
-    description: "RESTful APIs and distributed task processing built with FastAPI and Celery, designed for reliability and scale.",
-  },
-  {
-    icon: <FaDatabase className="w-5 h-5" />,
-    title: "Data Infrastructure",
-    description: "PostgreSQL schemas, automated pipelines, and real-time sync layers that keep products running smoothly.",
-  },
-  {
-    icon: <FaLightbulb className="w-5 h-5" />,
-    title: "Product Thinking",
-    description: "I don't just write code — I architect solutions that align with business goals and user needs.",
-  },
-];
-
-
 
 const techStack = [
   { name: "Next.js", icon: SiNextdotjs, color: "#FFFFFF", hoverClass: "hover:text-white" },
@@ -83,16 +58,15 @@ export default function HeroSection() {
             </p>
 
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight drop-shadow-[0_14px_30px_rgba(2,8,20,0.5)]">
-              Building Scalable{" "}
               <span className="bg-gradient-to-r from-blue-400 via-teal-200 to-green-300 bg-clip-text text-transparent">
-                Full-Stack Web Applications
-              </span>{" "}
+                Software Engineer
+              </span>
             </h1>
 
             <div className="space-y-6">
-              <p className="text-blue-100/70 text-base md:text-lg max-w-2xl leading-relaxed">
+              <p className="text-blue-100/85 text-base md:text-lg max-w-2xl leading-relaxed">
                 <span className="block mb-4">
-                  I architect full-stack systems from concept to production — designing resilient backends, crafting polished frontends, and building the data layers in between. Every project I touch is built to scale, perform, and last.
+                  Software Engineer focused on backend engineering, distributed systems, and building scalable, intelligent software products.
                 </span>
 
                 <span className="flex items-center gap-3 text-white/90 italic font-medium border-l-4 border-blue-500 pl-4 bg-blue-500/5 py-3 rounded-r-lg">
@@ -175,25 +149,27 @@ export default function HeroSection() {
       {/* About — below hero */}
       <section id="about" className="py-14 px-6 bg-[#071026]">
         <div className="max-w-5xl mx-auto">
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-3xl mx-auto">
-            {highlights.map((item, i) => (
-              <motion.div
-                key={i}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.45, delay: i * 0.08 }}
-                viewport={{ once: true, amount: 0.2 }}
-                whileHover={{ scale: 1.03, y: -4 }}
-                className="premium-card-soft rounded-xl p-4 border border-blue-200/15 bg-[#0b1733]/70 text-blue-100 shadow-[0_22px_52px_rgba(2,8,24,0.62),0_0_18px_rgba(59,130,246,0.18),inset_0_1px_0_rgba(255,255,255,0.08)] transition-all duration-300"
-              >
-                <div className="w-9 h-9 rounded-lg bg-blue-500/15 border border-blue-400/20 flex items-center justify-center text-blue-400 mb-3">
-                  {item.icon}
-                </div>
-                <h3 className="text-sm font-semibold text-white mb-1">{item.title}</h3>
-                <p className="text-blue-200/60 text-xs leading-relaxed">{item.description}</p>
-              </motion.div>
-            ))}
-          </div>
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5 }}
+            viewport={{ once: true, amount: 0.2 }}
+            className="premium-card-soft rounded-2xl p-6 md:p-10 border border-blue-200/20 bg-[#0b1733]/75 text-blue-100 shadow-[0_22px_52px_rgba(2,8,24,0.62),0_0_24px_rgba(59,130,246,0.12),inset_0_1px_0_rgba(255,255,255,0.08)] max-w-3xl mx-auto"
+          >
+            <p className="text-[11px] uppercase tracking-[0.24em] text-blue-300/80 mb-3">About Me</p>
+            <h2 className="text-2xl md:text-3xl font-bold premium-gradient-title mb-6">Engineering reliable systems with purpose.</h2>
+            <div className="space-y-5 text-blue-100/88 text-[15px] md:text-[17px] leading-8 md:leading-8">
+              <p>
+                I&apos;m a Software Engineer focused on backend engineering, distributed systems, and building scalable, intelligent software products. I work across the stack, turning complex problems into reliable software solutions through thoughtful architecture, clean code, and continuous learning.
+              </p>
+              <p>
+                My experience spans frontend and full-stack development, with a growing specialisation in backend architecture, asynchronous processing, database systems, cloud infrastructure, and AI engineering.
+              </p>
+              <p>
+                I&apos;m passionate about understanding how complex systems work, designing reliable software architectures, and building technology that solves meaningful real-world problems.
+              </p>
+            </div>
+          </motion.div>
         </div>
       </section>
     </>

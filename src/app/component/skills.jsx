@@ -6,7 +6,7 @@ import { motion } from "framer-motion";
 export default function Skills() {
   const certifications = [
     {
-      title: "Professional Development",
+      title: "Certifications",
       items: [
         { name: "Docker Foundations Professional Certificate", issuer: "Docker, Inc", image: "/Docker_Mark_660x400.png" },
         { name: "Microservices Foundations Professional Certificate by Kong", issuer: "Kong", image: "/Kongtype_Logo.jpg" },
@@ -32,10 +32,10 @@ export default function Skills() {
           viewport={{ once: true }}
           className="text-3xl md:text-4xl font-bold mb-2 text-center premium-gradient-title"
         >
-          Professional Development
+          Certifications
         </motion.h2>
-        <p className="text-center text-blue-200/70 max-w-2xl mx-auto mb-12 text-sm md:text-base">
-          Course-based professional development spanning microservices, containers, Linux, and data engineering.
+        <p className="text-center text-blue-200/75 max-w-2xl mx-auto mb-12 text-sm md:text-base">
+          Professional certifications spanning microservices, containers, Linux, and data engineering.
         </p>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">

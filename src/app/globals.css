@@ -120,6 +120,9 @@ header {
 
 #about,
 #experience,
+#projects,
+#education,
+#certifications,
 #skills,
 #contacts,
 footer {
@@ -129,6 +132,9 @@ footer {
 
 #about::before,
 #experience::before,
+#projects::before,
+#education::before,
+#certifications::before,
 #skills::before,
 #contacts::before,
 footer::before {
@@ -144,6 +150,9 @@ footer::before {
 
 #about > *,
 #experience > *,
+#projects > *,
+#education > *,
+#certifications > *,
 #skills > *,
 #contacts > *,
 footer > * {

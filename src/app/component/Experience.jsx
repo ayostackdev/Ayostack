@@ -6,16 +6,6 @@ import { FaBriefcase } from "react-icons/fa";
 
 const experiences = [
   {
-    role: "Lead Full-Stack Engineer & Product Architect",
-    company: "C&S Unification Funaab Chapel",
-    location: "Abeokuta, Nigeria",
-    date: "Sep 2025 - Present",
-    link: "https://cssf-funaab.vercel.app",
-    image: "/CSSF-FUNAAB-LOGO.jpg",
-    highlight:
-      "Architected the organization's first centralized digital platform and custom admin dashboard, streamlining content management.",
-  },
-  {
     role: "Data & Business Intelligence Intern",
     company: "Sunfi",
     location: "Lagos, Nigeria",
@@ -41,8 +31,8 @@ export default function Experience() {
         >
           Experience
         </motion.h2>
-        <p className="text-center text-blue-200/70 max-w-xl mx-auto mb-10">
-          A snapshot of roles where I&apos;ve shipped products and solved real problems.
+        <p className="text-center text-blue-200/75 max-w-xl mx-auto mb-10">
+          Professional roles where I&apos;ve contributed to real-world systems and data workflows.
         </p>
 
         <div className="relative">

@@ -2,10 +2,10 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Ayostack - Ayokunle Shittu | Full-Stack Software Engineer",
+    name: "Software Engineer | Ayostack",
     short_name: "Ayostack",
     description:
-      "Full-stack software engineer building scalable Next.js apps, FastAPI & Celery backends, and PostgreSQL data layers.",
+      "Software Engineer focused on backend engineering, distributed systems, and building scalable, intelligent software products.",
     start_url: "/",
     display: "standalone",
     orientation: "portrait",
