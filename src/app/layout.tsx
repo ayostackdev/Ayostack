@@ -66,7 +66,7 @@ export const metadata: Metadata = {
     siteName: "Ayostack",
     images: [
       {
-        url: "https://www.ayostack.dev/og-image.png?v=20260807",
+        url: "/opengraph-image",
         width: 1200,
         height: 630,
         alt: "Software Engineer — Ayostack",
@@ -81,7 +81,7 @@ export const metadata: Metadata = {
     title: "Software Engineer | Ayostack",
     description:
       "Focused on backend engineering, distributed systems, and intelligent software products.",
-    images: ["https://www.ayostack.dev/og-image.png?v=20260807"],
+    images: ["/opengraph-image"],
     creator: "@ayle_2",
     site: "@ayle_2",
   },
