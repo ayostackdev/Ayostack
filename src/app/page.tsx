@@ -2,7 +2,6 @@ import Header from "./component/header";
 import HeroSection from "./component/Hero";
 import Experience from "./component/Experience";
 import Projects from "./component/Projects";
-import Education from "./component/Education";
 import SplashScreen from "./component/SplashScreen";
 
 import Skills from "./component/skills";
@@ -16,7 +15,6 @@ export default function Home() {
       <HeroSection />
       <Experience />
       <Projects />
-      <Education />
       <Skills />
       <Footer />
     </div>

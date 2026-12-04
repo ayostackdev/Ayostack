@@ -160,13 +160,10 @@ export default function HeroSection() {
             <h2 className="text-2xl md:text-3xl font-bold premium-gradient-title mb-6">Engineering reliable systems with purpose.</h2>
             <div className="space-y-5 text-blue-100/88 text-[15px] md:text-[17px] leading-8 md:leading-8">
               <p>
-                I&apos;m a Software Engineer focused on backend engineering, distributed systems, and building scalable, intelligent software products. I work across the stack, turning complex problems into reliable software solutions through thoughtful architecture, clean code, and continuous learning.
+                I&apos;m a Software Engineer focused on backend engineering, distributed systems, and building scalable, intelligent software products—turning complex problems into reliable solutions through thoughtful architecture and clean code.
               </p>
               <p>
-                My experience spans frontend and full-stack development, with a growing specialisation in backend architecture, asynchronous processing, database systems, cloud infrastructure, and AI engineering.
-              </p>
-              <p>
-                I&apos;m passionate about understanding how complex systems work, designing reliable software architectures, and building technology that solves meaningful real-world problems.
+                My experience spans frontend and full-stack development, with growing specialisation in backend architecture, async processing, databases, cloud infrastructure, and AI engineering.
               </p>
             </div>
           </motion.div>

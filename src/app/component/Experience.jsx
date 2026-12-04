@@ -29,10 +29,10 @@ export default function Experience() {
           viewport={{ once: true }}
           className="text-3xl md:text-4xl font-bold mb-2 text-center premium-gradient-title"
         >
-          Experience
+          Experience & Education
         </motion.h2>
         <p className="text-center text-blue-200/75 max-w-xl mx-auto mb-10">
-          Professional roles where I&apos;ve contributed to real-world systems and data workflows.
+          Professional roles and academic foundation behind my engineering work.
         </p>
 
         <div className="relative">
@@ -98,6 +98,35 @@ export default function Experience() {
             ))}
           </div>
         </div>
+
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.45 }}
+          viewport={{ once: true, amount: 0.3 }}
+          className="premium-card-soft rounded-xl p-4 md:p-5 max-w-3xl mx-auto mt-10"
+        >
+          <div className="flex items-center gap-4">
+            <Image
+              src="/images.jpg"
+              alt="Federal University of Agriculture, Abeokuta logo"
+              width={56}
+              height={56}
+              className="w-14 h-14 rounded-full object-cover border border-blue-200/20 bg-white/5"
+            />
+            <div>
+              <h3 className="text-blue-50 font-semibold text-base md:text-lg leading-snug">
+                B.Sc. Statistics
+              </h3>
+              <p className="text-blue-200/80 text-sm md:text-base">
+                Federal University of Agriculture, Abeokuta (FUNAAB)
+              </p>
+              <p className="text-blue-300/60 text-xs font-mono mt-1">
+                2023 - 2027
+              </p>
+            </div>
+          </div>
+        </motion.div>
       </div>
     </section>
   );
