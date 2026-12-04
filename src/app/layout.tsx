@@ -66,7 +66,7 @@ export const metadata: Metadata = {
     siteName: "Ayostack",
     images: [
       {
-        url: "/opengraph-image",
+        url: "/opengraph-image?v=20261204b",
         width: 1200,
         height: 630,
         alt: "Software Engineer — Ayostack",
@@ -81,7 +81,7 @@ export const metadata: Metadata = {
     title: "Software Engineer | Ayostack",
     description:
       "Focused on backend engineering, distributed systems, and intelligent software products.",
-    images: ["/opengraph-image"],
+    images: ["/opengraph-image?v=20261204b"],
     creator: "@ayle_2",
     site: "@ayle_2",
   },
@@ -178,7 +178,7 @@ export default function RootLayout({
                   "@id": "https://www.ayostack.dev#organization",
                   name: "Ayostack Technologies Limited",
                   url: "https://ayostack.dev",
-                  logo: "https://www.ayostack.dev/og-image.png?v=20260807",
+                  logo: "https://www.ayostack.dev/og-image.png?v=20261204b",
                   description: "Build Beyond Limits. Building scalable backend systems, distributed applications, and intelligent software products.",
                   foundingDate: "2024",
                   founder: {

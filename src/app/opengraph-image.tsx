@@ -1,4 +1,5 @@
 import { ImageResponse } from "next/og";
+import { OG_ICON } from "./og-icon";
 
 export const runtime = "edge";
 export const alt = "Software Engineer — Ayostack";
@@ -21,8 +22,18 @@ export default function OGImage() {
           fontFamily: "sans-serif",
         }}
       >
-        <div style={{ fontSize: 28, color: "#60a5fa", marginBottom: 16, letterSpacing: 4, textTransform: "uppercase" }}>
-          Ayostack
+        <div style={{ display: "flex", alignItems: "center", marginBottom: 28 }}>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={OG_ICON}
+            alt="Ayostack"
+            width={96}
+            height={96}
+            style={{ borderRadius: 24, marginRight: 24 }}
+          />
+          <div style={{ fontSize: 28, color: "#60a5fa", letterSpacing: 4, textTransform: "uppercase" }}>
+            Ayostack
+          </div>
         </div>
         <div style={{ fontSize: 64, fontWeight: 800, lineHeight: 1.1, marginBottom: 24 }}>
           Software Engineer
