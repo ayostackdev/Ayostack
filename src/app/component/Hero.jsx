@@ -1,7 +1,8 @@
 "use client";
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { FaLinkedin, FaCubes } from "react-icons/fa";
+import { FaLinkedin, FaGithub, FaInstagram, FaEnvelope, FaCubes } from "react-icons/fa";
+import { FaXTwitter } from "react-icons/fa6";
 import { FaPython } from "react-icons/fa6";
 import {
   SiNextdotjs,
@@ -115,10 +116,35 @@ export default function HeroSection() {
               </div>
             </div>
 
-            <div className="flex flex-wrap justify-center md:justify-start gap-4 pt-4">
-              <a href="https://www.linkedin.com/in/ayokunle-shittu-560a9a162?utm_source=share&utm_campaign=share_via&utm_content&utm_medium=android_app" target="_blank" rel="noopener noreferrer" className="premium-shine px-8 py-4 border border-white/10 bg-white/5 backdrop-blur-md rounded-full font-bold hover:bg-white/10 transition-all flex items-center gap-2 premium-card-soft">
-                <FaLinkedin className="text-blue-400" /> LinkedIn Profile
+            <div className="flex flex-wrap justify-center md:justify-start gap-3 pt-4">
+              <a href="#projects" className="premium-button premium-shine rounded-full bg-blue-500 px-6 py-3 font-bold text-white shadow-[0_12px_30px_rgba(59,130,246,0.25)]">
+                Explore my work <span aria-hidden="true">↗</span>
               </a>
+              <a href="#contacts" className="rounded-full border border-blue-200/20 bg-white/5 px-6 py-3 font-bold text-blue-100 backdrop-blur-md hover:bg-white/10">
+                Let&apos;s connect
+              </a>
+            </div>
+
+            <div className="flex flex-wrap items-center justify-center md:justify-start gap-2 pt-2 text-sm text-blue-200/70">
+              <span className="mr-1 text-xs uppercase tracking-[0.18em] text-blue-300/60">Find me</span>
+              {[
+                { href: "https://github.com/Ayostack-web", label: "GitHub", icon: FaGithub },
+                { href: "https://www.linkedin.com/in/ayokunle-shittu-560a9a162", label: "LinkedIn", icon: FaLinkedin },
+                { href: "https://x.com/ayostackdev", label: "X", icon: FaXTwitter },
+                { href: "https://www.instagram.com/ayokunle_shittu/", label: "Instagram", icon: FaInstagram },
+                { href: "mailto:ayokunleshittu@gmail.com", label: "Email", icon: FaEnvelope },
+              ].map(({ href, label, icon: Icon }) => (
+                <a
+                  key={label}
+                  href={href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={label}
+                  className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-blue-200/15 bg-blue-500/5 text-blue-200 transition-colors hover:border-blue-300/40 hover:bg-blue-500/15 hover:text-white"
+                >
+                  <Icon size={15} />
+                </a>
+              ))}
             </div>
           </motion.div>
 

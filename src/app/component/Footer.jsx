@@ -1,11 +1,16 @@
 "use client";
-import { FaFacebookF, FaInstagram, FaGithub, FaLinkedinIn } from "react-icons/fa";
+import { FaFacebookF, FaInstagram, FaGithub, FaLinkedinIn, FaEnvelope } from "react-icons/fa";
 import { FaXTwitter } from "react-icons/fa6"; // New X (Twitter) logo
 
 export default function Footer() {
   const socials = [
     {
-      href: "https://x.com/ayle_2",
+      href: "mailto:ayokunleshittu@gmail.com",
+      label: "Email",
+      icon: <FaEnvelope />,
+    },
+    {
+      href: "https://x.com/ayostackdev",
       label: "X",
       icon: <FaXTwitter />,
     },
@@ -32,7 +37,7 @@ export default function Footer() {
   ];
 
   return (
-    <footer className="w-full border-t border-blue-200/15 bg-[#0a1530] text-blue-100">
+    <footer id="contacts" className="w-full border-t border-blue-200/15 bg-[#0a1530] text-blue-100">
       <div className="mx-auto max-w-[1100px] px-4 py-10 md:px-8 md:py-12">
         <p className="text-[11px] uppercase tracking-[0.2em] text-blue-300/75">Let us build something exceptional</p>
         <h2 className="mt-2 text-2xl font-bold premium-gradient-title md:text-3xl">Connect With Me</h2>

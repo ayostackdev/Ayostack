@@ -82,8 +82,8 @@ export const metadata: Metadata = {
     description:
       "Focused on backend engineering, distributed systems, and intelligent software products.",
     images: ["/opengraph-image?v=20261204b"],
-    creator: "@ayle_2",
-    site: "@ayle_2",
+    creator: "@ayostackdev",
+    site: "@ayostackdev",
   },
 
   robots: {
@@ -156,7 +156,7 @@ export default function RootLayout({
                     "https://github.com/Ayostack-web",
                     "https://www.linkedin.com/in/ayokunleshittu/",
                     "https://www.instagram.com/ayokunle_shittu/",
-                    "https://x.com/ayle_2",
+                    "https://x.com/ayostackdev",
                   ],
                   knowsAbout: [
                     "Backend Engineering",
@@ -194,7 +194,7 @@ export default function RootLayout({
                     "https://github.com/Ayostack-web",
                     "https://www.linkedin.com/in/ayokunleshittu/",
                     "https://www.instagram.com/ayokunle_shittu/",
-                    "https://x.com/ayle_2",
+                    "https://x.com/ayostackdev",
                   ],
                   areaServed: "NG",
                 },
