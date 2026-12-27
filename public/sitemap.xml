@@ -9,6 +9,10 @@
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
+      <image:loc>https://www.ayostack.dev/Hafg48yWAAA41cF.jpg</image:loc>
+      <image:title>Ayokunle Shittu - About</image:title>
+    </image:image>
+    <image:image>
       <image:loc>https://www.ayostack.dev/og-image.png?v=20261204b</image:loc>
       <image:title>Ayokunle Shittu - Software Engineer Portfolio | Ayostack</image:title>
     </image:image>
