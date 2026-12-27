@@ -67,7 +67,7 @@ export default function HeroSection() {
             <div className="space-y-6">
               <p className="text-blue-100/85 text-base md:text-lg max-w-2xl leading-relaxed">
                 <span className="block mb-4">
-                  Software Engineer focused on backend engineering, distributed systems, and building scalable, intelligent software products.
+                  Software Engineer focused on backend engineering, distributed systems, and AI engineering, building scalable, intelligent software products.
                 </span>
 
                 <span className="flex items-center gap-3 text-white/90 italic font-medium border-l-4 border-blue-500 pl-4 bg-blue-500/5 py-3 rounded-r-lg">
