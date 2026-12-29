@@ -146,7 +146,7 @@ export default function RootLayout({
                   "@id": "https://www.ayostack.dev#person",
                   name: "Ayokunle Shittu",
                   url: "https://www.ayostack.dev",
-                  image: "https://www.ayostack.dev/toffee-3514~2.jpg",
+                  image: "https://www.ayostack.dev/ayokunle-shittu-about.jpg",
                   jobTitle: "Software Engineer",
                   worksFor: {
                     "@type": "Organization",

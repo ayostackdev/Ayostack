@@ -183,7 +183,7 @@ export default function HeroSection() {
             className="premium-card-soft rounded-2xl p-6 md:p-10 border border-blue-200/20 bg-[#0b1733]/75 text-blue-100 shadow-[0_22px_52px_rgba(2,8,24,0.62),0_0_24px_rgba(59,130,246,0.12),inset_0_1px_0_rgba(255,255,255,0.08)] max-w-5xl mx-auto grid md:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] gap-8 items-center"
           >
             <div className="relative aspect-[4/5] w-full max-w-xs mx-auto overflow-hidden rounded-2xl border border-blue-200/20">
-              <Image src="/Hafg48yWAAA41cF.jpg" alt="Ayokunle Shittu" fill sizes="(max-width: 768px) 80vw, 320px" className="object-cover" />
+              <Image src="/ayokunle-shittu-about.jpg" alt="Ayokunle Shittu, software engineer" fill sizes="(max-width: 768px) 80vw, 320px" className="object-cover" />
             </div>
             <div>
             <p className="text-[11px] uppercase tracking-[0.24em] text-blue-300/80 mb-3">About Me</p>
