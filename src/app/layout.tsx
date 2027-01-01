@@ -66,10 +66,10 @@ export const metadata: Metadata = {
     siteName: "Ayostack",
     images: [
       {
-        url: "/opengraph-image?v=20261204b",
+        url: "/opengraph-image",
         width: 1200,
         height: 630,
-        alt: "Software Engineer — Ayostack",
+        alt: "Ayokunle Shittu — Software Engineer | Ayostack",
       },
     ],
     locale: "en_US",
@@ -81,7 +81,7 @@ export const metadata: Metadata = {
     title: "Software Engineer | Ayostack",
     description:
       "Focused on backend engineering, distributed systems, and intelligent software products.",
-    images: ["/opengraph-image?v=20261204b"],
+    images: ["/opengraph-image"],
     creator: "@ayostackdev",
     site: "@ayostackdev",
   },
@@ -146,7 +146,7 @@ export default function RootLayout({
                   "@id": "https://www.ayostack.dev#person",
                   name: "Ayokunle Shittu",
                   url: "https://www.ayostack.dev",
-                  image: "https://www.ayostack.dev/ayokunle-shittu-about.jpg",
+                  image: "https://www.ayostack.dev/profile.jpg",
                   jobTitle: "Software Engineer",
                   worksFor: {
                     "@type": "Organization",
@@ -178,7 +178,7 @@ export default function RootLayout({
                   "@id": "https://www.ayostack.dev#organization",
                   name: "Ayostack Technologies Limited",
                   url: "https://ayostack.dev",
-                  logo: "https://www.ayostack.dev/og-image.png?v=20261204b",
+                  logo: "https://www.ayostack.dev/og-image.png",
                   description: "Build Beyond Limits. Building scalable backend systems, distributed applications, and intelligent software products.",
                   foundingDate: "2024",
                   founder: {

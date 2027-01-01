@@ -129,7 +129,7 @@ export default function HeroSection() {
               <span className="mr-1 text-xs uppercase tracking-[0.18em] text-blue-300/60">Find me</span>
               {[
                 { href: "https://github.com/Ayostack-web", label: "GitHub", icon: FaGithub },
-                { href: "https://www.linkedin.com/in/ayokunle-shittu-560a9a162", label: "LinkedIn", icon: FaLinkedin },
+                { href: "https://www.linkedin.com/in/ayokunleshittu/", label: "LinkedIn", icon: FaLinkedin },
                 { href: "https://x.com/ayostackdev", label: "X", icon: FaXTwitter },
                 { href: "https://www.instagram.com/ayokunle_shittu/", label: "Instagram", icon: FaInstagram },
                 { href: "mailto:ayokunleshittu@gmail.com", label: "Email", icon: FaEnvelope },
@@ -154,17 +154,18 @@ export default function HeroSection() {
             transition={{ duration: 0.8, delay: 0.2 }}
             className="flex-1 flex justify-center"
           >
-            <div className="relative group">
+            <div className="relative flex justify-center">
               <div className={`absolute -inset-1 rounded-full blur-md opacity-75 group-hover:opacity-100 transition duration-1000 group-hover:duration-200 ${styles.card}`}
                    style={{ padding: 0, borderRadius: '50%', minHeight: 'auto' }}>
               </div>
               <div className="relative w-64 h-66 sm:w-80 sm:h-80 rounded-full overflow-hidden border-2 border-[#071026] z-10">
                 <Image
-                  src="/toffee-3514~2.jpg"
-                  alt="Ayokunle Shittu"
-                  fill
+                  src="/profile.jpg"
+                  alt="Ayokunle Shittu, software engineer"
+                  width={320}
+                  height={320}
                   priority
-                  className="object-cover group-hover:scale-110 transition-transform duration-700"
+                  className="object-cover"
                 />
               </div>
             </div>
@@ -175,15 +176,9 @@ export default function HeroSection() {
       {/* About — below hero */}
       <section id="about" className="py-14 px-6 bg-[#071026]">
         <div className="max-w-5xl mx-auto">
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5 }}
-            viewport={{ once: true, amount: 0.2 }}
-            className="premium-card-soft rounded-2xl p-6 md:p-10 border border-blue-200/20 bg-[#0b1733]/75 text-blue-100 shadow-[0_22px_52px_rgba(2,8,24,0.62),0_0_24px_rgba(59,130,246,0.12),inset_0_1px_0_rgba(255,255,255,0.08)] max-w-5xl mx-auto grid md:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] gap-8 items-center"
-          >
+          <div className="premium-card-soft rounded-2xl p-6 md:p-10 border border-blue-200/20 bg-[#0b1733]/75 text-blue-100 shadow-[0_22px_52px_rgba(2,8,24,0.62),0_0_24px_rgba(59,130,246,0.12),inset_0_1px_0_rgba(255,255,255,0.08)] max-w-5xl mx-auto grid md:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] gap-8 items-center">
             <div className="relative aspect-[4/5] w-full max-w-xs mx-auto overflow-hidden rounded-2xl border border-blue-200/20">
-              <Image src="/ayokunle-shittu-about.jpg" alt="Ayokunle Shittu, software engineer" fill sizes="(max-width: 768px) 80vw, 320px" className="object-cover" />
+              <Image src="/ayokunle-shittu-about.jpg" alt="Ayokunle Shittu, software engineer" width={640} height={800} sizes="(max-width: 768px) 80vw, 320px" className="object-cover" priority />
             </div>
             <div>
             <p className="text-[11px] uppercase tracking-[0.24em] text-blue-300/80 mb-3">About Me</p>
@@ -197,7 +192,7 @@ export default function HeroSection() {
               </p>
             </div>
             </div>
-          </motion.div>
+          </div>
         </div>
       </section>
     </>
